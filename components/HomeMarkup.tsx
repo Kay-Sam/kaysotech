@@ -479,7 +479,7 @@ Our mission is simple: turn your vision into reality. Whether you're a startup, 
 
           <div class="col-lg-4 box" data-aos="zoom-in">
             <h3>Starter </h3>
-            <h4><span>Range from #100k - #200k</span></h4>
+            <h4><span>Range from #200k - #300k</span></h4>
             <ul>
               <li><i class="bi bi-check"></i> Up to 5 pages</li>
               <li><i class="bi bi-check"></i> Responsive design</li>
@@ -494,7 +494,7 @@ Our mission is simple: turn your vision into reality. Whether you're a startup, 
           <div class="col-lg-4 box featured" data-aos="zoom-in">
             <span class="featured-badge">Featured</span>
             <h3>Business</h3>
-            <h4><span>Range from #200k - #500k</span></h4>
+            <h4><span>Range from #300k - #500k</span></h4>
             <ul>
               <li><i class="bi bi-check"></i> Modern UI / custom design</li>
               <li><i class="bi bi-check"></i> Up to 10 pages</li>
