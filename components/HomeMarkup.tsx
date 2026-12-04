@@ -21,9 +21,9 @@ export default function Markup() {
               <li><a href="#services">Custom Web Design</a></li></li>
               <li><a href="#services">Web development</a></li>
               <li><a href="#services">E-commerce Solutions</a></li>
-              <li><a href="#services">Training & Mentorship</a></li>
             </ul>
           </li> 
+          <li><a href="/training">Training</a></li>
           <li><a href="#portfolio">Portfolio</a></li>
           <li><a href="#contact">Contact</a></li>
           <li><a class="getstarted scrollto"
@@ -184,7 +184,7 @@ Our mission is simple: turn your vision into reality. Whether you're a startup, 
               <div class="card-body">
                 <h5 class="card-title">Training & Mentorship</a></h5>
                 <p class="card-text">One-on-one or group training sessions for individuals or teams who want to learn design, development, or website management.</p>
-                <div class="read-more"><a href="https://api.whatsapp.com/send/?phone=2347053088651&text=Hello+there%21%0AI%27m+interested+in+your+Training/Mentorship.%0AI+would+like+to+know+more+about+your+pricing.%0AThank+you.&type=phone_number&app_absent=0"><i class="bi bi-arrow-right"></i>  Get Started</a></div>
+                <div class="read-more"><a href="/training"><i class="bi bi-arrow-right"></i>  Explore Training</a></div>
               </div>
             </div>
           </div>
@@ -656,7 +656,7 @@ Our mission is simple: turn your vision into reality. Whether you're a startup, 
                 <div class="info-box" data-aos="fade-up">
                   <i class="bi bi-geo-alt"></i>
                   <h3>Our Address</h3>
-                  <p>Olodo, Ibadan Oyo State</p>
+                  <p>Orita Odan, Olodo, Ibadan, Oyo State</p>
                 </div>
               </div>
               <div class="col-md-6">
@@ -674,6 +674,17 @@ Our mission is simple: turn your vision into reality. Whether you're a startup, 
                 </div>
               </div>
             </div>
+
+            <iframe
+              class="w-100 rounded mt-4"
+              src="https://maps.google.com/maps?q=Orita%20Odan%2C%20Olodo%2C%20Ibadan%2C%20Oyo%20State%2C%20Nigeria&output=embed"
+              title="Map showing Orita Odan, Olodo, Ibadan"
+              width="600"
+              height="300"
+              style="border: 0;"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
 
           </div>
 
@@ -727,7 +738,7 @@ Our mission is simple: turn your vision into reality. Whether you're a startup, 
     <select class="form-control" id="budget">
       <option value="">Select Budget</option>
       <option>₦100k - ₦200k</option>
-      <option>₦200k - ₦500k</option>
+      <option>₦300k - ₦500k</option>
       <option>₦500k - UPWARD</option>
     </select>
   </div>
@@ -805,7 +816,7 @@ Our mission is simple: turn your vision into reality. Whether you're a startup, 
           <ul>
             <li><a href="/services#webdesign">Web Design</a></li>
             <li><a href="/services#webdevelopment">Web Development</a></li>
-            <li><a href="/services#training">Tutorial & Mentorship</a></li>
+            <li><a href="/training">Tutorial & Mentorship</a></li>
             <li><a href="/services#ecommerce">E-commerce Solutions             
             </a></li>
           </ul>
@@ -814,7 +825,7 @@ Our mission is simple: turn your vision into reality. Whether you're a startup, 
         <div class="col-lg-3 col-md-12 footer-contact text-center text-md-start">
           <h4>Contact Us</h4>
           <p>
-            Olodo, Ibadan Oyo State <br>
+            Orita Odan, Olodo, Ibadan, Oyo State <br>
             <strong>Phone:</strong><span><a href="tel:07053088651" class="tag"> 07053088651</a><br>
             <strong >Email:</strong><a href="mailto:info@kaysotech.com.ng" class="tag"> info@kaysotech.com.ng</a><br>
           </p>

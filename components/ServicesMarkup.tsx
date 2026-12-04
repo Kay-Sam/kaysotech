@@ -1,4 +1,4 @@
-﻿export default function Markup() {
+export default function Markup() {
   return (
     <div
       dangerouslySetInnerHTML={{
@@ -27,12 +27,12 @@
 <li><a href="#webdesign">Custom Web Design</a></li>
 <li><a href="#webdevelopment">Web Development</a></li>
 <li><a href="#ecommerce">E-commerce Solutions</a></li>
-<li><a href="#training">Training & Mentorship</a></li>
 </ul>
 </li>
 
+<li><a href="/training">Training</a></li>
 <li><a href="/#portfolio">Portfolio</a></li>
-<li><a href="https://api.whatsapp.com/send/?phone=2347053088651&text=Hello+there%21%0AI%27m+interested+in+your+website+development+services.%0AI+would+like+to+know+more+about+your+pricing.%0AThank+you.&type=phone_number&app_absent=0" target="_blank" rel="noopener">Contact</a></li>
+<li><a href="/#contact">Contact</a></li>
 
 <li>
 <a class="getstarted"
@@ -170,7 +170,7 @@ Launch and grow your online store with secure payment integration.
 Hands-on mentorship programs for aspiring developers and tech enthusiasts.
 </p>
 
-<a href="https://api.whatsapp.com/send/?phone=2347053088651&text=Hello+there%21%0AI%27m+interested+in+your+Training+services.%0AI+would+like+to+know+more+about+your+pricing.%0AThank+you.&type=phone_number&app_absent=0" class="btn btn-services">Learn More</a>
+<a href="/training" class="btn btn-services">Explore Training</a>
 
 </div>
 
@@ -261,7 +261,7 @@ Hands-on mentorship programs for aspiring developers and tech enthusiasts.
           <li>Product management</li>
           <li>Payment gateway integration</li>
         </ul>
-        <a href="https://api.whatsapp.com/send/?phone=2347053088651&text=Hello+there%21%0AI%27m+interested+in+your+website+development+services.%0AI+would+like+to+know+more+about+your+pricing.%0AThank+you.&type=phone_number&app_absent=0" class="btn-services mt-3">Get Started</a>
+        <a href="https://api.whatsapp.com/send/?phone=2347053088651&text=Hello+there%21%0AI%27m+interested+in+your+ecommerce.%0AI+would+like+to+know+more+about+your+pricing.%0AThank+you.&type=phone_number&app_absent=0" class="btn-services mt-3">Get Started</a>
       </div>
 
     </div>
@@ -288,7 +288,7 @@ Hands-on mentorship programs for aspiring developers and tech enthusiasts.
           <li>Career guidance</li>
           <li>Real world mentorship</li>
         </ul>
-        <a href="https://api.whatsapp.com/send/?phone=2347053088651&text=Hello+there%21%0AI%27m+interested+in+your+website+development+services.%0AI+would+like+to+know+more+about+your+pricing.%0AThank+you.&type=phone_number&app_absent=0" class="btn-services mt-3">Get Started</a>
+        <a href="/training" class="btn-services mt-3">Explore the Training Route</a>
       </div>
 
     </div>
@@ -350,7 +350,7 @@ Start Your Project
           <ul>
             <li><a href="/services#webdesign">Web Design</a></li>
             <li><a href="/services#webdevelopment">Web Development</a></li>
-            <li><a href="/services#training">Tutorial & Mentorship</a></li>
+            <li><a href="/training">Tutorial & Mentorship</a></li>
             <li><a href="/services#ecommerce">E-commerce Solutions             
             </a></li>
           </ul>
@@ -359,7 +359,7 @@ Start Your Project
         <div class="col-lg-3 col-md-12 footer-contact text-center text-md-start">
           <h4>Contact Us</h4>
           <p>
-            Olodo, Ibadan Oyo State <br>
+            Orita Odan, Olodo, Ibadan, Oyo State <br>
             <strong>Phone:</strong><span><a href="tel:07053088651" class="tag"> 07053088651</a><br>
             <strong >Email:</strong><a href="mailto:infokaysotech@gmail.com" class="tag"> infokaysotech@gmail.com</a><br>
           </p>
