@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Script from "next/script";
+import SiteWhatsAppButton from "../components/SiteWhatsAppButton";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -70,6 +71,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 })(window,document,'script','dataLayer','GTM-W336Q359');`}
           </Script>
           {children}
+          <SiteWhatsAppButton />
         </body>
       </html>
   );

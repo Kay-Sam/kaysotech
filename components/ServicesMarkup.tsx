@@ -379,17 +379,7 @@ Start Your Project
   </footer><!-- End Footer -->
   <!-- End Footer -->
 
-<a href="https://api.whatsapp.com/send?phone=2347053088651&text=Hello%2C%20I%20am%20contacting%20you%20from%20your%20website"
-   class="whatsapp-btn" 
-   id="whatsappBtn" 
-   target="_blank" 
-   title="Message us on WhatsApp">
-  <i class="bi bi-whatsapp"></i> Message Us
-</a>
-
   
-  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
-
   <!-- Vendor JS Files -->
   
   

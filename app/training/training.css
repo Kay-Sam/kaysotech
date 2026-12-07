@@ -1,0 +1,753 @@
+.training-page {
+  --training-primary: var(--color-primary, #0d42ff);
+  --training-secondary: var(--color-secondary, #0e1d34);
+  --training-accent: #fdc134;
+  --training-ink: #172338;
+  --training-muted: #617087;
+  --training-border: #e4e9f1;
+  color: var(--training-ink);
+  overflow: clip;
+}
+
+.training-page .container {
+  max-width: 1200px;
+}
+
+.training-page a:focus-visible,
+.training-page button:focus-visible,
+.training-page summary:focus-visible {
+  outline: 3px solid var(--training-accent);
+  outline-offset: 3px;
+}
+
+.training-hero {
+  position: relative;
+  padding: 142px 0 76px;
+  background:
+    radial-gradient(ellipse at 87% 18%, rgba(13, 66, 255, 0.1), transparent 34%),
+    linear-gradient(135deg, #f8faff 0%, #fff 58%, #fffaf0 100%);
+}
+
+.training-hero::before {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 29%;
+  height: 100%;
+  background: linear-gradient(180deg, rgba(13, 66, 255, 0.05), transparent);
+  content: "";
+  pointer-events: none;
+}
+
+.training-hero__inner {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.94fr);
+  align-items: center;
+  gap: clamp(36px, 6vw, 84px);
+}
+
+.training-hero__content {
+  max-width: 590px;
+}
+
+.training-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 14px;
+  color: var(--training-primary);
+  font-size: 0.82rem;
+  font-weight: 750;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.training-hero h1 {
+  margin: 0 0 20px;
+  color: var(--training-secondary);
+  font-size: clamp(2.5rem, 5vw, 4.25rem);
+  font-weight: 800;
+  letter-spacing: -0.045em;
+  line-height: 1.08;
+}
+
+.training-hero__intro {
+  max-width: 540px;
+  margin: 0 0 28px;
+  color: var(--training-muted);
+  font-size: clamp(1.05rem, 1.8vw, 1.2rem);
+  line-height: 1.75;
+}
+
+.training-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.training-button {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 12px 20px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  font: inherit;
+  font-size: 0.96rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+  transition:
+    transform 160ms ease,
+    background-color 160ms ease,
+    border-color 160ms ease,
+    box-shadow 160ms ease;
+  cursor: pointer;
+}
+
+.training-button:hover {
+  transform: translateY(-2px);
+}
+
+.training-button--primary {
+  background: var(--training-primary);
+  color: #fff;
+  box-shadow: 0 8px 18px rgba(13, 66, 255, 0.18);
+}
+
+.training-button--primary:hover {
+  background: #0936d8;
+  color: #fff;
+}
+
+.training-button--light {
+  border-color: var(--training-border);
+  background: #fff;
+  color: var(--training-secondary);
+}
+
+.training-button--light:hover {
+  border-color: var(--training-primary);
+  color: var(--training-primary);
+}
+
+.training-hero__note {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 24px 0 0;
+  color: var(--training-muted);
+  font-size: 0.93rem;
+}
+
+.training-hero__note .bi {
+  color: #1b9b66;
+}
+
+.training-hero__visual {
+  position: relative;
+  padding: 13px;
+  border: 1px solid rgba(13, 66, 255, 0.09);
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.8);
+  box-shadow: 0 24px 65px rgba(14, 29, 52, 0.15);
+}
+
+.training-hero__visual > img {
+  display: block;
+  width: 100%;
+  height: clamp(280px, 35vw, 440px);
+  border-radius: 16px;
+  object-fit: cover;
+}
+
+.training-hero__badge {
+  position: absolute;
+  right: -18px;
+  bottom: 34px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  max-width: calc(100% - 24px);
+  padding: 14px 18px;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 12px 30px rgba(14, 29, 52, 0.16);
+  color: var(--training-secondary);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.training-hero__badge .bi {
+  color: var(--training-primary);
+  font-size: 1.25rem;
+}
+
+.training-section {
+  padding: 84px 0;
+}
+
+.training-section__heading {
+  max-width: 680px;
+  margin: 0 auto 34px;
+  text-align: center;
+}
+
+.training-section__heading h2,
+.training-final-cta h2 {
+  margin: 0 0 12px;
+  color: var(--training-secondary);
+  font-size: clamp(1.9rem, 3vw, 2.65rem);
+  font-weight: 800;
+  letter-spacing: -0.035em;
+}
+
+.training-section__heading > p:last-child {
+  margin: 0;
+  color: var(--training-muted);
+  font-size: 1.02rem;
+  line-height: 1.7;
+}
+
+.training-course-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+  gap: 24px;
+}
+
+.training-course-card {
+  overflow: hidden;
+  border: 1px solid var(--training-border);
+  border-radius: 15px;
+  background: #fff;
+  box-shadow: 0 10px 32px rgba(14, 29, 52, 0.07);
+  transition:
+    transform 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.training-course-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 42px rgba(14, 29, 52, 0.12);
+}
+
+.training-course-card__image {
+  position: relative;
+  height: 190px;
+  overflow: hidden;
+  background: #edf2fb;
+}
+
+.training-course-card__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 300ms ease;
+}
+
+.training-course-card:hover .training-course-card__image img {
+  transform: scale(1.035);
+}
+
+.training-level {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  padding: 6px 11px;
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  border-radius: 50px;
+  background: rgba(255, 255, 255, 0.95);
+  color: var(--training-secondary);
+  font-size: 0.76rem;
+  font-weight: 750;
+}
+
+.training-course-card__body {
+  padding: 22px;
+}
+
+.training-course-card__title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.training-course-card__title h3 {
+  margin: 0;
+  color: var(--training-secondary);
+  font-size: 1.2rem;
+  font-weight: 750;
+  line-height: 1.35;
+}
+
+.training-course-card__icon {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  place-items: center;
+  border-radius: 11px;
+  background: rgba(13, 66, 255, 0.08);
+  color: var(--training-primary);
+  font-size: 1.25rem;
+}
+
+.training-course-card__summary {
+  min-height: 48px;
+  margin: 16px 0;
+  color: var(--training-muted);
+  line-height: 1.55;
+}
+
+.training-course-meta {
+  display: grid;
+  gap: 11px;
+  margin: 0;
+  padding: 15px 0;
+  border-top: 1px solid var(--training-border);
+  border-bottom: 1px solid var(--training-border);
+}
+
+.training-course-meta > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.training-course-meta dt,
+.training-course-meta dd {
+  margin: 0;
+  font-size: 0.88rem;
+}
+
+.training-course-meta dt {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--training-muted);
+}
+
+.training-course-meta dt .bi {
+  color: var(--training-primary);
+}
+
+.training-course-meta dd {
+  color: var(--training-secondary);
+  font-weight: 700;
+  text-align: right;
+}
+
+.training-course-card__pricing {
+  min-height: 48px;
+  margin: 15px 0;
+  color: var(--training-muted);
+  font-size: 0.85rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.training-course-card__actions {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 10px;
+}
+
+.training-course-card__actions .training-button {
+  min-width: 0;
+  padding: 11px 12px;
+  font-size: 0.9rem;
+}
+
+.training-button--outline {
+  border-color: var(--training-border);
+  background: #fff;
+  color: var(--training-secondary);
+}
+
+.training-button--outline:hover {
+  border-color: var(--training-primary);
+  color: var(--training-primary);
+}
+
+.training-course-details {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid var(--training-border);
+  animation: training-reveal 180ms ease both;
+}
+
+.training-course-details h4 {
+  margin: 0 0 12px;
+  color: var(--training-secondary);
+  font-size: 1rem;
+  font-weight: 750;
+}
+
+.training-course-details ul {
+  display: grid;
+  gap: 9px;
+  margin: 0 0 17px;
+  padding: 0;
+  list-style: none;
+}
+
+.training-course-details li {
+  position: relative;
+  padding-left: 21px;
+  color: var(--training-muted);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.training-course-details li::before {
+  position: absolute;
+  top: 0.1em;
+  left: 0;
+  color: #1b9b66;
+  font-family: bootstrap-icons;
+  content: "\f26a";
+}
+
+.training-course-details p {
+  margin: 10px 0 0;
+  color: var(--training-muted);
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+.training-course-details strong {
+  color: var(--training-secondary);
+}
+
+.training-advanced {
+  margin: 30px 0 0;
+  color: var(--training-muted);
+  text-align: center;
+}
+
+.training-advanced a {
+  color: var(--training-primary);
+  font-weight: 750;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.training-why {
+  background:
+    radial-gradient(ellipse at 10% 100%, rgba(253, 193, 52, 0.11), transparent 36%),
+    #f6f8fc;
+}
+
+.training-why .training-section__heading {
+  margin-bottom: 28px;
+}
+
+.training-benefits {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.training-benefits li {
+  display: flex;
+  min-height: 100px;
+  align-items: center;
+  gap: 14px;
+  padding: 20px;
+  border: 1px solid rgba(14, 29, 52, 0.07);
+  border-radius: 12px;
+  background: #fff;
+  color: var(--training-secondary);
+  font-weight: 700;
+}
+
+.training-benefits .bi {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  place-items: center;
+  border-radius: 12px;
+  background: rgba(253, 193, 52, 0.19);
+  color: var(--training-secondary);
+  font-size: 1.2rem;
+}
+
+.training-classes__inner {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(34px, 7vw, 90px);
+}
+
+.training-classes .training-section__heading {
+  margin: 0;
+  text-align: left;
+}
+
+.training-class-list {
+  display: grid;
+  gap: 13px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.training-class-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 17px 18px;
+  border: 1px solid var(--training-border);
+  border-radius: 11px;
+  background: #fff;
+  color: var(--training-muted);
+  line-height: 1.55;
+}
+
+.training-class-list .bi {
+  flex: 0 0 auto;
+  margin-top: 2px;
+  color: var(--training-primary);
+  font-size: 1.1rem;
+}
+
+.training-faq {
+  background: #f6f8fc;
+}
+
+.training-faq__list {
+  display: grid;
+  max-width: 850px;
+  gap: 11px;
+  margin: 0 auto;
+}
+
+.training-faq__item {
+  padding: 0 20px;
+  border: 1px solid var(--training-border);
+  border-radius: 10px;
+  background: #fff;
+}
+
+.training-faq__item summary {
+  position: relative;
+  padding: 18px 28px 18px 0;
+  color: var(--training-secondary);
+  font-weight: 700;
+  line-height: 1.45;
+  cursor: pointer;
+  list-style: none;
+}
+
+.training-faq__item summary::-webkit-details-marker {
+  display: none;
+}
+
+.training-faq__item summary::after {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  color: var(--training-primary);
+  font-family: bootstrap-icons;
+  content: "\f282";
+  transform: translateY(-50%);
+}
+
+.training-faq__item[open] summary::after {
+  content: "\f286";
+}
+
+.training-faq__item p {
+  margin: -2px 0 18px;
+  color: var(--training-muted);
+  line-height: 1.65;
+}
+
+.training-final-cta {
+  margin: 0;
+  padding: 50px 0;
+  background:
+    radial-gradient(ellipse at 87% 0%, rgba(253, 193, 52, 0.2), transparent 35%),
+    linear-gradient(120deg,#1a348b, #315ff3);
+  color: #fff;
+}
+
+.training-final-cta > .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 26px;
+}
+
+.training-final-cta .training-eyebrow {
+  color: #ffda7d;
+}
+
+.training-final-cta h2 {
+  margin-bottom: 8px;
+  color: #fff;
+}
+
+.training-final-cta p:last-child {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.training-button--outline-light {
+  border-color: rgba(255, 255, 255, 0.45);
+  background: transparent;
+  color: #fff;
+}
+
+.training-button--outline-light:hover {
+  border-color: #fff;
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+}
+
+@keyframes training-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 991px) {
+  .training-hero__inner {
+    gap: 36px;
+  }
+
+  .training-course-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .training-course-card:last-child {
+    grid-column: 1 / -1;
+    width: calc(50% - 12px);
+    justify-self: center;
+  }
+
+  .training-benefits {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767px) {
+  .training-hero {
+    padding: 116px 0 56px;
+  }
+
+  .training-hero__inner {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .training-hero h1 {
+    max-width: 580px;
+  }
+
+  .training-hero__visual {
+    max-width: 600px;
+  }
+
+  .training-hero__visual > img {
+    height: 300px;
+  }
+
+  .training-hero__badge {
+    right: 8px;
+  }
+
+  .training-section {
+    padding: 64px 0;
+  }
+
+  .training-section__heading {
+    margin-bottom: 28px;
+  }
+
+  .training-course-grid {
+    grid-template-columns: 1fr;
+    max-width: 540px;
+    margin: 0 auto;
+  }
+
+  .training-course-card:last-child {
+    grid-column: auto;
+    width: auto;
+  }
+
+  .training-course-card__summary,
+  .training-course-card__pricing {
+    min-height: 0;
+  }
+
+  .training-classes__inner {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .training-final-cta > .container {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+}
+
+@media (max-width: 479px) {
+  .training-hero {
+    padding-top: 106px;
+  }
+
+  .training-hero__actions,
+  .training-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .training-hero__content > .training-actions {
+    max-width: 360px;
+  }
+
+  .training-hero__visual > img {
+    height: 235px;
+  }
+
+  .training-benefits {
+    grid-template-columns: 1fr;
+  }
+
+  .training-benefits li {
+    min-height: 78px;
+  }
+
+  .training-course-card__body {
+    padding: 19px;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .training-page *,
+  .training-page *::before,
+  .training-page *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

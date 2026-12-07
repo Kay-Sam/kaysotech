@@ -1,1 +1,10 @@
 /* Vendor and site CSS are linked in app/layout.tsx to retain their original load order and URLs. */
+
+.whatsapp-btn.is-visible {
+  display: flex;
+}
+
+.whatsapp-btn:focus-visible {
+  outline: 3px solid #fdc134;
+  outline-offset: 3px;
+}
