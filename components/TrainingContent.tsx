@@ -76,7 +76,7 @@ const faqs = [
   {
     question: "Do I need a laptop?",
     answer:
-      "Yes, a laptop is recommended. Minimum specifications: [PLACEHOLDER].",
+      "Yes, a laptop is recommended.",
   },
   {
     question: "How do payments work?",
