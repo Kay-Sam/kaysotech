@@ -98,7 +98,7 @@ ${getValue("message")}`;
         </>
       )}
       <Script
-        src="/assets/js/main.js?v=nextjs-fix-1"
+        src="/assets/js/main.js?v=nextjs-fix-3"
         strategy="afterInteractive"
       />
     </>
